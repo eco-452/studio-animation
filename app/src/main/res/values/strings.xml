@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ফানি শর্ট স্টুডিও</string>
+    <string name="action_audio">অডিও</string>
+    <string name="action_background">দৃশ্য ছবি</string>
+    <string name="action_subtitle">সাবটাইটেল</string>
+    <string name="action_play">চালাও</string>
+    <string name="action_pause">থামাও</string>
+    <string name="action_record">রেকর্ড</string>
+    <string name="action_stop">থামাও</string>
+    <string name="action_projects">প্রজেক্ট</string>
+    <string name="preset_girl_only">মেয়ে একা</string>
+    <string name="preset_boy_only">ছেলে একা</string>
+    <string name="preset_both">দুজনেই</string>
+    <string name="tab_scene">দৃশ্য</string>
+    <string name="tab_style">সাজ</string>
+    <string name="tab_effect">ইফেক্ট</string>
+    <string name="tab_sound">সাউন্ড</string>
+    <string name="tab_export">এক্সপোর্ট</string>
+    <string name="girl_name">মেয়ে</string>
+    <string name="boy_name">ছেলে</string>
+    <string name="cd_stage">অ্যানিমেটেড স্টেজ</string>
+    <string name="cd_girl_controller">মেয়ের কন্ট্রোলার</string>
+    <string name="cd_boy_controller">ছেলের কন্ট্রোলার</string>
+    <string name="cd_third_controller">তৃতীয় ক্যারেক্টার কন্ট্রোলার</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_share">শেয়ার করুন</string>
+    <string name="cd_save">সংরক্ষণ করুন</string>
+    <string name="cd_delete">মুছে ফেলুন</string>
+    <string name="cd_play_pause">চালাও বা থামাও</string>
+    <string name="cd_record">রেকর্ড শুরু বা বন্ধ</string>
+</resources>

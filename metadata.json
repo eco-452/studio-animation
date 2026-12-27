@@ -1,0 +1,6 @@
+{
+  "name": "ফানি শর্ট স্টুডিও",
+  "description": "অ্যানিমেটেড চিবি ক্যারেক্টার, লাইভ কন্ট্রোলার, বাংলা সাবটাইটেল ও MP4 রেকর্ডিংসহ অফলাইন শর্ট ভিডিও স্টুডিও।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
